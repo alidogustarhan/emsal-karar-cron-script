@@ -1,0 +1,56 @@
+[
+  {
+    "documentId": "1032817700",
+    "index": 149185,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:1032817700 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-13T05:56:04.044Z"
+  },
+  {
+    "documentId": "999681000",
+    "index": 163254,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:999681000 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-13T10:24:54.043Z"
+  },
+  {
+    "documentId": "874308000",
+    "index": 227824,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "HTTP 429",
+    "status": "retrying",
+    "at": "2026-04-14T00:09:30.385Z"
+  },
+  {
+    "documentId": "856598100",
+    "index": 234490,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:856598100 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-14T01:14:16.069Z"
+  },
+  {
+    "documentId": "849295300",
+    "index": 247912,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:849295300 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-14T03:33:53.679Z"
+  },
+  {
+    "documentId": "749499100",
+    "index": 300016,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:749499100 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-14T19:48:52.649Z"
+  }
+]

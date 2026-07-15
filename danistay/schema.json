@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DanistaySearchDocument",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["documentId", "itemTypeName", "kararTarihi"],
+  "properties": {
+    "documentId": { "type": "string" },
+    "itemTypeName": { "type": "string", "enum": ["DANISTAYKARAR"] },
+    "itemType": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "name": { "type": "string" },
+        "description": { "type": ["string", "null"] }
+      }
+    },
+    "birimAdi": { "type": ["string", "null"] },
+    "esasNo": { "type": ["string", "null"] },
+    "kararNo": { "type": ["string", "null"] },
+    "kararTarihi": { "type": ["string", "null"] },
+    "kararTarihiStr": { "type": ["string", "null"] },
+    "_fetchedAt": { "type": "string", "format": "date-time" },
+    "_source": { "type": "string" }
+  }
+}
+

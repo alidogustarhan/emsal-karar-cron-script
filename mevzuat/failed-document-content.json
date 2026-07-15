@@ -1,0 +1,24 @@
+[
+  {
+    "reason": "get_document_content_failed",
+    "message": "Runtime exception:null",
+    "at": "2026-04-01T10:57:42.692Z",
+    "request": {
+      "url": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent",
+      "method": "POST",
+      "payload": {
+        "data": {
+          "documentType": "MEVZUAT",
+          "id": "223577"
+        },
+        "applicationName": "UyapMevzuat"
+      }
+    },
+    "context": {
+      "mevzuatListeId": "69cbd654a2591b3208c43712",
+      "mvUid": "19720baf1316f6f55d674c3d30f05b2eed670b85109737003b7dfa94f3d019bd",
+      "mevzuatId": "223577",
+      "listType": "Kurum ve Kuruluş Yönetmelikleri"
+    }
+  }
+]

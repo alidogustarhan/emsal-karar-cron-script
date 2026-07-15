@@ -1,0 +1,92 @@
+[
+  {
+    "documentId": "1058329800",
+    "index": 62505,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:1058329800 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-04T22:23:13.398Z"
+  },
+  {
+    "documentId": "963389500",
+    "index": 85021,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:963389500 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-05T01:15:09.316Z"
+  },
+  {
+    "documentId": "960087800",
+    "index": 85350,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:960087800 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-05T01:18:42.803Z"
+  },
+  {
+    "documentId": "913284400",
+    "index": 94081,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:913284400 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-05T02:24:59.617Z"
+  },
+  {
+    "documentId": "854288200",
+    "index": 111999,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:854288200 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-05T04:47:26.953Z"
+  },
+  {
+    "documentId": "847391900",
+    "index": 114830,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:847391900 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-05T05:07:28.872Z"
+  },
+  {
+    "documentId": "802817600",
+    "index": 125967,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:802817600 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-05T06:37:02.212Z"
+  },
+  {
+    "documentId": "761775100",
+    "index": 133604,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "HTTP 429",
+    "status": "retrying",
+    "at": "2026-04-05T07:35:44.462Z"
+  },
+  {
+    "documentId": "762326600",
+    "index": 134092,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:762326600 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-05T07:41:51.196Z"
+  },
+  {
+    "documentId": "749738900",
+    "index": 137709,
+    "attempt": 1,
+    "maxRetries": 3,
+    "message": "Record not found exception:749738900 Id'li döküman sistemde bulunamadı!!!",
+    "status": "retrying",
+    "at": "2026-04-05T08:12:13.810Z"
+  }
+]

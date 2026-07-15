@@ -1,0 +1,1 @@
+* yeni eklenen veriler en sona gelmiyo çünkü boş tırnka işareti ile query atıyoruz yani baştan kazmak lazım o zaman db de son kalınan kısım kısmı pek anlam ifade etmiyor.

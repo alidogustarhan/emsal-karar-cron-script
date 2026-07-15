@@ -1,0 +1,1502 @@
+[
+  {
+    "pageNumber": 350,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 350,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:23.721Z"
+  },
+  {
+    "pageNumber": 354,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 354,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:23.828Z"
+  },
+  {
+    "pageNumber": 356,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 356,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:23.927Z"
+  },
+  {
+    "pageNumber": 357,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 357,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:26.434Z"
+  },
+  {
+    "pageNumber": 358,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 358,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:25.778Z"
+  },
+  {
+    "pageNumber": 359,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 359,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:28.665Z"
+  },
+  {
+    "pageNumber": 360,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 360,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:28.738Z"
+  },
+  {
+    "pageNumber": 361,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 361,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:28.758Z"
+  },
+  {
+    "pageNumber": 362,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 362,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:30.561Z"
+  },
+  {
+    "pageNumber": 363,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 363,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:31.305Z"
+  },
+  {
+    "pageNumber": 364,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 364,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:33.510Z"
+  },
+  {
+    "pageNumber": 365,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 365,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:33.508Z"
+  },
+  {
+    "pageNumber": 366,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 366,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:33.654Z"
+  },
+  {
+    "pageNumber": 367,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 367,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:35.500Z"
+  },
+  {
+    "pageNumber": 368,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 368,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:36.087Z"
+  },
+  {
+    "pageNumber": 369,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 369,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:38.286Z"
+  },
+  {
+    "pageNumber": 370,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 370,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:38.471Z"
+  },
+  {
+    "pageNumber": 371,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 371,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:38.413Z"
+  },
+  {
+    "pageNumber": 372,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 372,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:40.295Z"
+  },
+  {
+    "pageNumber": 373,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 373,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:30:40.888Z"
+  },
+  {
+    "pageNumber": 390,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 390,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:20.406Z"
+  },
+  {
+    "pageNumber": 392,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 392,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:22.711Z"
+  },
+  {
+    "pageNumber": 393,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 393,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:22.105Z"
+  },
+  {
+    "pageNumber": 394,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 394,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:21.633Z"
+  },
+  {
+    "pageNumber": 395,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 395,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:21.699Z"
+  },
+  {
+    "pageNumber": 396,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 396,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:25.164Z"
+  },
+  {
+    "pageNumber": 397,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 397,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:26.350Z"
+  },
+  {
+    "pageNumber": 398,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 398,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:26.484Z"
+  },
+  {
+    "pageNumber": 399,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 399,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:26.918Z"
+  },
+  {
+    "pageNumber": 400,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 400,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:27.402Z"
+  },
+  {
+    "pageNumber": 401,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 401,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:29.911Z"
+  },
+  {
+    "pageNumber": 402,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 402,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:33.123Z"
+  },
+  {
+    "pageNumber": 403,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 403,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:31.206Z"
+  },
+  {
+    "pageNumber": 404,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 404,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:31.600Z"
+  },
+  {
+    "pageNumber": 405,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 405,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:32.125Z"
+  },
+  {
+    "pageNumber": 406,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 406,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:34.690Z"
+  },
+  {
+    "pageNumber": 407,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 407,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:35.938Z"
+  },
+  {
+    "pageNumber": 408,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 408,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:36.334Z"
+  },
+  {
+    "pageNumber": 409,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 409,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:36.926Z"
+  },
+  {
+    "pageNumber": 410,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 410,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:23:37.829Z"
+  },
+  {
+    "pageNumber": 432,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 432,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:23.440Z"
+  },
+  {
+    "pageNumber": 433,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 433,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:23.440Z"
+  },
+  {
+    "pageNumber": 434,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 434,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:23.434Z"
+  },
+  {
+    "pageNumber": 435,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 435,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:23.440Z"
+  },
+  {
+    "pageNumber": 436,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 436,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:23.439Z"
+  },
+  {
+    "pageNumber": 437,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 437,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:29.242Z"
+  },
+  {
+    "pageNumber": 438,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 438,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:29.280Z"
+  },
+  {
+    "pageNumber": 439,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 439,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:29.317Z"
+  },
+  {
+    "pageNumber": 440,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 440,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:29.285Z"
+  },
+  {
+    "pageNumber": 441,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 441,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:29.359Z"
+  },
+  {
+    "pageNumber": 442,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 442,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:35.192Z"
+  },
+  {
+    "pageNumber": 443,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 443,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:35.278Z"
+  },
+  {
+    "pageNumber": 444,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 444,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:35.181Z"
+  },
+  {
+    "pageNumber": 445,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 445,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:35.212Z"
+  },
+  {
+    "pageNumber": 446,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 446,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:35.278Z"
+  },
+  {
+    "pageNumber": 447,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 447,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:40.173Z"
+  },
+  {
+    "pageNumber": 448,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 448,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:40.110Z"
+  },
+  {
+    "pageNumber": 449,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 449,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:40.173Z"
+  },
+  {
+    "pageNumber": 450,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 450,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:41.002Z"
+  },
+  {
+    "pageNumber": 451,
+    "pageSize": 100,
+    "itemTypeList": [
+      "ISTINAFHUKUK"
+    ],
+    "message": "Runtime exception:{0}:IOException occurred when talking to server at: https://ftsemsal.uyap.gov.tr/solr",
+    "payload": {
+      "data": {
+        "pageSize": 100,
+        "pageNumber": 451,
+        "itemTypeList": [
+          "ISTINAFHUKUK"
+        ],
+        "phrase": "\" \"",
+        "sortFields": [
+          "KARAR_TARIHI"
+        ],
+        "sortDirection": "desc"
+      },
+      "applicationName": "UyapMevzuat",
+      "paging": true
+    },
+    "at": "2026-04-06T09:39:40.909Z"
+  }
+]

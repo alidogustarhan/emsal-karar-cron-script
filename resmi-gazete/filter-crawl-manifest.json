@@ -1,0 +1,114 @@
+{
+  "description": "Resmi Gazete /Home/Filter DataTables istegi — tarih araligi tek seferlik arsiv; site ayni filtreyi ileride farkli dondurebilir.",
+  "endpoint": "https://resmigazete.gov.tr/Home/Filter",
+  "method": "POST",
+  "dateRange": {
+    "from": "2009-12-31",
+    "to": "2026-04-05"
+  },
+  "pageSize": 100,
+  "concurrency": 8,
+  "examplePayload": {
+    "draw": 2,
+    "columns": [
+      {
+        "data": null,
+        "name": "",
+        "searchable": true,
+        "orderable": false,
+        "search": {
+          "value": "",
+          "regex": false
+        }
+      },
+      {
+        "data": "kanunKararNo",
+        "name": "",
+        "searchable": true,
+        "orderable": false,
+        "search": {
+          "value": "",
+          "regex": false
+        }
+      },
+      {
+        "data": "resmiGazeteTarihiFormatted",
+        "name": "",
+        "searchable": true,
+        "orderable": false,
+        "search": {
+          "value": "",
+          "regex": false
+        }
+      },
+      {
+        "data": "resmiGazeteSayisi",
+        "name": "",
+        "searchable": true,
+        "orderable": false,
+        "search": {
+          "value": "",
+          "regex": false
+        }
+      },
+      {
+        "data": null,
+        "name": "",
+        "searchable": true,
+        "orderable": false,
+        "search": {
+          "value": "",
+          "regex": false
+        }
+      }
+    ],
+    "order": [],
+    "start": 0,
+    "length": 100,
+    "search": {
+      "value": "",
+      "regex": false
+    },
+    "parameters": {
+      "searchtype": "1",
+      "genelaranacakkelime": "",
+      "genelbaslangictarihi": "2009-12-31",
+      "genelbitistarihi": "2026-04-05",
+      "genelsayi": "",
+      "genelmevzuatsayisi": "",
+      "genelmukerrer": "",
+      "genelmevzuatturu": "",
+      "genelkurumkodu": ""
+    }
+  },
+  "runs": [
+    {
+      "completedAt": "2026-04-05T15:00:50.695Z",
+      "durationMs": 176970,
+      "dateRange": {
+        "genelbaslangictarihi": "2009-12-31",
+        "genelbitistarihi": "2026-04-05"
+      },
+      "recordsTotalApi": 82558,
+      "recordsFilteredApi": 82558,
+      "mongoDocCountThisFilter": 82558,
+      "pageSize": 100,
+      "concurrency": 8,
+      "insertedCount": 82558
+    }
+  ],
+  "lastRun": {
+    "completedAt": "2026-04-05T15:00:50.695Z",
+    "durationMs": 176970,
+    "dateRange": {
+      "genelbaslangictarihi": "2009-12-31",
+      "genelbitistarihi": "2026-04-05"
+    },
+    "recordsTotalApi": 82558,
+    "recordsFilteredApi": 82558,
+    "mongoDocCountThisFilter": 82558,
+    "pageSize": 100,
+    "concurrency": 8,
+    "insertedCount": 82558
+  }
+}
